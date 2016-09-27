@@ -6,6 +6,6 @@ Corona IDE is designed to be a simple, easy-to-use development environment, prov
 
 ## Development Status
 
-Corona is currently in the planning stages - see the current plans
+Corona is currently in the planning stages - [see the current plans](https://github.com/Corona-IDE/corona-ide/wiki/Roadmap)
 
 
