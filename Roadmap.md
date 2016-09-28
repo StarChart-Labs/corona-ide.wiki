@@ -10,3 +10,5 @@ The current plans for future Corona IDE features. This is a rough outline - noth
 - Markdown Editing
 - Git Source Control Integration
 - Searching Within Projects
+- Gradle Plugin for Projects
+- Gradle Plugin for Corona Plug-in development
