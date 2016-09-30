@@ -4,13 +4,15 @@ The current plans for future Corona IDE features. This is a rough outline - noth
 
 # Proposed Features - Unassigned
 
-- Basic Navigation
+- Navigation
     - Projects
         - Create New Project With Appropriate Setup
         - View Projects
         - Delete Projects
     - Project Group Structure
     - Searching Within Projects
+    - File Groups [Issue #5](https://github.com/Corona-IDE/corona-ide/issues/5)
+    - Open File Grouping [Issue #6](https://github.com/Corona-IDE/corona-ide/issues/6)
 - Languages
     - Java
         - Compilation
@@ -20,7 +22,7 @@ The current plans for future Corona IDE features. This is a rough outline - noth
         - Creation of new classes and other constructs
         - Support for specifying Java version
         - Classpath specification
-            - Multiple classpath containers which can be used/excluded for subsets of source files (compile, test, etc)
+            - Multiple classpath containers which can be used/excluded for subsets of source files (compile, test, etc) [Issue #4](https://github.com/Corona-IDE/corona-ide/issues/4)
        - Running applications
         - Debugging
     - Groovy
@@ -30,7 +32,9 @@ The current plans for future Corona IDE features. This is a rough outline - noth
 - Build Systems
     - Gradle Integration
     - Maven Integration
-- Gradle Plugin for Projects
+- Gradle Plugin
+    - Basic Project Properties [Issue #2](https://github.com/Corona-IDE/corona-ide/issues/2)
+    - Environment Properties [Issue #7](https://github.com/Corona-IDE/corona-ide/issues/7)
 - Gradle Plugin for Corona Plug-in development
 
 # Alpha (~0.5) - Write a Java Project From Scratch Within the IDE
