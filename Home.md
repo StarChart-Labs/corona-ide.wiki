@@ -14,7 +14,7 @@ With IDEs like Eclipse and IntelliJ around, why write a new one? Corona IDE want
 
 ## Development Status
 
-Corona is currently in the planning stages - [see the current plans](https://github.com/Corona-IDE/corona-ide/wiki/Roadmap)
+Corona is currently in the planning stages - [see the Roadmap](https://github.com/Corona-IDE/corona-ide/wiki/Roadmap)!
 
 ## Implementation
 
