@@ -37,6 +37,14 @@ The current plans for future Corona IDE features. This is a rough outline - noth
     - Environment Properties [(Issue #7)](https://github.com/Corona-IDE/corona-ide/issues/7)
 - Gradle Plugin for Corona Plug-in development
 
-# Alpha (~0.5) - Write a Java Project From Scratch Within the IDE
+# Alpha (~0.5)
 
-# GA (~1.0) - General Productivety Features Implemented - Corona Switches to Being Developed Within Corona IDE
+Goal: Write a Java Project From Scratch Within the IDE
+
+## Features
+
+# GA (~1.0)
+
+Goal: General Productivity Features Implemented - Corona Switches to Being Developed Within Corona IDE
+
+## Features
