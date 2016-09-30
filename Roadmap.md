@@ -6,6 +6,9 @@ The current plans for future Corona IDE features. This is a rough outline - noth
 
 - Basic Navigation
     - Projects
+        - Create New Project With Appropriate Setup
+        - View Projects
+        - Delete Projects
     - Project Group Structure
     - Searching Within Projects
 - Languages
@@ -29,3 +32,7 @@ The current plans for future Corona IDE features. This is a rough outline - noth
     - Maven Integration
 - Gradle Plugin for Projects
 - Gradle Plugin for Corona Plug-in development
+
+# Alpha (~0.5) - Write a Java Project From Scratch Within the IDE
+
+# GA (~1.0) - General Productivety Features Implemented - Corona Switches to Being Developed Within Corona IDE
