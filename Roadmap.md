@@ -2,7 +2,7 @@
 
 The current plans for future Corona IDE features. This is a rough outline - nothing is final until it ships!
 
-# Proposed Features - Unassigned
+# Proposed Features - Unassigned <a name="proposed"></a>
 
 - Navigation
     - Projects
@@ -37,13 +37,13 @@ The current plans for future Corona IDE features. This is a rough outline - noth
     - Environment Properties [(Issue #7)](https://github.com/Corona-IDE/corona-ide/issues/7)
 - Gradle Plugin for Corona Plug-in development
 
-# Alpha (~0.5)
+# Alpha (~0.5) <a name="alpha"></a>
 
 Goal: Write a Java Project From Scratch Within the IDE
 
 ## Features
 
-# GA (~1.0)
+# GA (~1.0) <a name="ga"></a>
 
 Goal: General Productivity Features Implemented - Corona Switches to Being Developed Within Corona IDE
 
