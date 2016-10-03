@@ -5,7 +5,6 @@ The current plans for future Corona IDE features. This is a rough outline - noth
 # Proposed Features - Unassigned <a name="proposed"></a>
 
 - Navigation
-    - Searching Within Projects
     - File Groups [(Issue #5)](https://github.com/Corona-IDE/corona-ide/issues/5)
     - Open File Grouping [(Issue #6)](https://github.com/Corona-IDE/corona-ide/issues/6)
 - Languages
@@ -43,6 +42,7 @@ Goal: Write a Java Project From Scratch Within the IDE
         - Create New Project With Appropriate Setup
         - View Projects
         - Delete Projects
+    - Searching Within Projects
 
 # GA (~1.0) <a name="ga"></a>
 
