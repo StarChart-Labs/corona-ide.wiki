@@ -5,7 +5,6 @@ The current plans for future Corona IDE features. This is a rough outline - noth
 # Proposed Features - Unassigned <a name="proposed"></a>
 
 - Navigation
-    - File Groups [(Issue #5)](https://github.com/Corona-IDE/corona-ide/issues/5)
     - Open File Grouping [(Issue #6)](https://github.com/Corona-IDE/corona-ide/issues/6)
 - Languages
     - Java
@@ -52,3 +51,10 @@ Goal: General Productivity Features Implemented - Corona Switches to Being Devel
 
 - Navigation
     - Project Group Structure
+
+# Backlog (Future Releases) <a name="backlog"></a>
+
+## Features
+
+- Navigation
+    - File Groups [(Issue #5)](https://github.com/Corona-IDE/corona-ide/issues/5)
