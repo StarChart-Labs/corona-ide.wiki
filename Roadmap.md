@@ -37,16 +37,19 @@ The current plans for future Corona IDE features. This is a rough outline - noth
 
 Goal: Write a Java Project From Scratch Within the IDE
 
+## Features
+
 - Navigation
     - Projects
         - Create New Project With Appropriate Setup
         - View Projects
         - Delete Projects
 
-## Features
-
 # GA (~1.0) <a name="ga"></a>
 
 Goal: General Productivity Features Implemented - Corona Switches to Being Developed Within Corona IDE
 
 ## Features
+
+- Navigation
+    - Project Group Structure
