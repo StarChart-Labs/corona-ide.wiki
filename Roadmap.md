@@ -6,16 +6,11 @@ The current plans for future Corona IDE features. This is a rough outline - noth
 
 - Languages
     - Java
-        - Compilation
-        - Error/Warning markers
         - Code Completion
         - Package-style project viewing
         - Creation of new classes and other constructs
-        - Support for specifying Java version
-        - Classpath specification
-            - Multiple classpath containers which can be used/excluded for subsets of source files (compile, test, etc) [(Issue #4)](https://github.com/Corona-IDE/corona-ide/issues/4)
-       - Running applications
-        - Debugging
+        - Running applications
+            - Debugging
     - Groovy
 - Markdown Editing
 - Source Control
@@ -40,6 +35,13 @@ Goal: Write a Java Project From Scratch Within the IDE
         - View Projects
         - Delete Projects
     - Searching Within Projects
+- Languages
+    - Java
+        - Compilation
+        - Error/Warning markers
+        - Support for specifying Java version
+        - Classpath specification
+            - Multiple classpath containers which can be used/excluded for subsets of source files (compile, test, etc) [(Issue #4)](https://github.com/Corona-IDE/corona-ide/issues/4)
 
 # GA (~1.0) <a name="ga"></a>
 
