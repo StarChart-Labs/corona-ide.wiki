@@ -4,6 +4,10 @@ The current plans for future Corona IDE features. This is a rough outline - noth
 
 # Proposed Features - Unassigned <a name="proposed"></a>
 
+## Features
+
+- Ability to change/save layouts
+
 ## Plug-ins
 
 - Languages
