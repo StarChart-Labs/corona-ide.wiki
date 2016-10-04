@@ -4,6 +4,8 @@ The current plans for future Corona IDE features. This is a rough outline - noth
 
 # Proposed Features - Unassigned <a name="proposed"></a>
 
+## Plug-ins
+
 - Languages
     - Java
         - Code Completion
@@ -13,11 +15,15 @@ The current plans for future Corona IDE features. This is a rough outline - noth
             - Debugging
     - Groovy
 - Markdown Editing
+
 - Source Control
     - Git Integration
 - Build Systems
     - Gradle Integration
     - Maven Integration
+
+## Integrations
+
 - Gradle Plugin
     - Basic Project Properties [(Issue #2)](https://github.com/Corona-IDE/corona-ide/issues/2)
     - Environment Properties [(Issue #7)](https://github.com/Corona-IDE/corona-ide/issues/7)
@@ -35,6 +41,9 @@ Goal: Write a Java Project From Scratch Within the IDE
         - View Projects
         - Delete Projects
     - Searching Within Projects
+
+## Plug-ins
+
 - Languages
     - Java
         - Compilation
@@ -58,4 +67,9 @@ Goal: General Productivity Features Implemented - Corona Switches to Being Devel
 
 - Navigation
     - File Groups and Tailored working areas (Via "Views") [(Issue #5)](https://github.com/Corona-IDE/corona-ide/issues/5)
-    - Open File Grouping [(Issue #6)](https://github.com/Corona-IDE/corona-ide/issues/6)
+    - Open File Grouping [(Issue #6)](https://github.com/Corona-IDE/corona-ide/issues/6) (Plug-in?)
+
+## Plug-ins
+
+- API Tree view - show/construct an API path tree and allow linking to methods which implement them
+    - Integrations with MVC/Restlet to automatically construct the tree
