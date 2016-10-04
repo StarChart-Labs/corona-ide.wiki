@@ -39,6 +39,8 @@ Goal: Write a Java Project From Scratch Within the IDE
 
 ## Features
 
+- UI
+    - Editor
 - Navigation
     - Projects
         - Create New Project With Appropriate Setup
