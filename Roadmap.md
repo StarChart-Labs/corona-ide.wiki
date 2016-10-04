@@ -6,8 +6,6 @@ The current plans for future Corona IDE features. This is a rough outline - noth
 
 ## Plug-ins
 
-- Languages
-    - Groovy
 - Markdown Editing
 
 - Source Control
@@ -75,3 +73,5 @@ Goal: General Productivity Features Implemented - Corona Switches to Being Devel
 
 - API Tree view - show/construct an API path tree and allow linking to methods which implement them
     - Integrations with MVC/Restlet to automatically construct the tree
+- Languages
+    - Groovy
