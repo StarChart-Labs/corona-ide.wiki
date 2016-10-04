@@ -57,5 +57,5 @@ Goal: General Productivity Features Implemented - Corona Switches to Being Devel
 ## Features
 
 - Navigation
-    - File Groups [(Issue #5)](https://github.com/Corona-IDE/corona-ide/issues/5)
+    - File Groups and Tailored working areas (Via "Views") [(Issue #5)](https://github.com/Corona-IDE/corona-ide/issues/5)
     - Open File Grouping [(Issue #6)](https://github.com/Corona-IDE/corona-ide/issues/6)
