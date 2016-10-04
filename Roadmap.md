@@ -4,10 +4,6 @@ The current plans for future Corona IDE features. This is a rough outline - noth
 
 # Proposed Features - Unassigned <a name="proposed"></a>
 
-## Features
-
-- Ability to change/save layouts
-
 ## Plug-ins
 
 - Languages
@@ -64,6 +60,7 @@ Goal: General Productivity Features Implemented - Corona Switches to Being Devel
 
 ## Features
 
+- Ability to change/save layouts
 - Navigation
     - Project Group Structure
 
