@@ -4,11 +4,6 @@ The current plans for future Corona IDE features. This is a rough outline - noth
 
 # Proposed Features - Unassigned <a name="proposed"></a>
 
-## Plug-ins
-
-- Build Systems
-    - Maven Integration
-
 ## Integrations
 
 - Gradle Plugin
@@ -78,3 +73,5 @@ Goal: General Productivity Features Implemented - Corona Switches to Being Devel
 - Languages
     - Groovy
 - Markdown Editing
+- Build Systems
+    - Maven Integration
