@@ -6,8 +6,6 @@ The current plans for future Corona IDE features. This is a rough outline - noth
 
 ## Plug-ins
 
-- Markdown Editing
-
 - Source Control
     - Git Integration
 - Build Systems
@@ -75,3 +73,4 @@ Goal: General Productivity Features Implemented - Corona Switches to Being Devel
     - Integrations with MVC/Restlet to automatically construct the tree
 - Languages
     - Groovy
+- Markdown Editing
