@@ -70,6 +70,7 @@ Goal: General Productivity Features Implemented - Corona Switches to Being Devel
 
 - API Tree view - show/construct an API path tree and allow linking to methods which implement them
     - Integrations with MVC/Restlet to automatically construct the tree
+    - Implement with various views providing "providers", allow user to chose seeing "Java API", "REST API", etc
 - Languages
     - Groovy
 - Markdown Editing
