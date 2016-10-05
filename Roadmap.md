@@ -7,7 +7,6 @@ The current plans for future Corona IDE features. This is a rough outline - noth
 ## Plug-ins
 
 - Build Systems
-    - Gradle Integration
     - Maven Integration
 
 ## Integrations
@@ -61,6 +60,8 @@ Goal: General Productivity Features Implemented - Corona Switches to Being Devel
 
 - Source Control
     - Git Integration
+- Build Systems
+    - Gradle Integration
 
 # Backlog (Future Releases) <a name="backlog"></a>
 
