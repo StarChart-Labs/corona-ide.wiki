@@ -23,3 +23,7 @@ Interested about what's banging around in our heads? Check out the active [inves
 Interested in making a plug-in or contributing? Start by learning about the existing implementation and plans!
 
 - [Feature Architecture](https://github.com/Corona-IDE/corona-ide/wiki/Feature-Architecture)
+
+## Active Research Initiatives
+
+- [Java Compilation](https://github.com/Corona-IDE/corona-ide/wiki/Research---Java-Compilation)
