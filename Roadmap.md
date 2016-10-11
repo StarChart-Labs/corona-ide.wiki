@@ -25,7 +25,7 @@ Goal: A compiling, basic viewer which presents the basics of the representations
 
 # 0.2 <a name="0.2"></a>
 
-Goal: Improved basic navigation of projects
+Goal: Improved basic functionality around projects
 
 ## Features
 
