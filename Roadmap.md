@@ -6,9 +6,6 @@ The current plans for future Corona IDE features. This is a rough outline - noth
 
 ## Integrations
 
-- Gradle Plugin
-    - Basic Project Properties [(Issue #2)](https://github.com/Corona-IDE/corona-ide/issues/2)
-    - Environment Properties [(Issue #7)](https://github.com/Corona-IDE/corona-ide/issues/7)
 - Gradle Plugin for Corona Plug-in development
 
 # 0.1 <a name="0.1"></a>
@@ -36,6 +33,11 @@ Goal: Improved basic navigation of projects
     - Searching Within Projects
     - File navigation keyboard short cuts within Editor
 
+## Integrations
+
+- Gradle Plugin
+    - Basic Project Properties [(Issue #2)](https://github.com/Corona-IDE/corona-ide/issues/2)
+
 # 0.3 <a name="0.3"></a>
 
 Goal: Define a robust plug-in system for use by all libraries which wish to enhance Corona IDE functionality
@@ -43,6 +45,11 @@ Goal: Define a robust plug-in system for use by all libraries which wish to enha
 ## Features
 
 - Plug-in APIs to enhance functionality and hook into important processes
+
+## Integrations
+
+- Gradle Plugin
+    - Environment Properties [(Issue #7)](https://github.com/Corona-IDE/corona-ide/issues/7)
 
 # 0.4 <a name="0.4"></a>
 
