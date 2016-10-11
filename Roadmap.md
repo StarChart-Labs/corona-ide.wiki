@@ -11,20 +11,42 @@ The current plans for future Corona IDE features. This is a rough outline - noth
     - Environment Properties [(Issue #7)](https://github.com/Corona-IDE/corona-ide/issues/7)
 - Gradle Plugin for Corona Plug-in development
 
-# Alpha (~0.5) <a name="alpha"></a>
+# 0.1 <a name="0.1"></a>
 
-Goal: Write a Java Project From Scratch Within the IDE
+Goal: A compiling, basic viewer which presents the basics of the representations in the IDE
 
 ## Features
 
 - UI
     - Editor
+    - Project (folder/file) navigation
 - Navigation
     - Projects
         - Create New Project With Appropriate Setup
         - View Projects
         - Delete Projects
+
+# 0.2 <a name="0.2"></a>
+
+Goal: Improved basic navigation of projects
+
+## Features
+
+- Navigation
     - Searching Within Projects
+    - File navigation keyboard short cuts within Editor
+
+# 0.3 <a name="0.3"></a>
+
+Goal: Define a robust plug-in system for use by all libraries which wish to enhance Corona IDE functionality
+
+## Features
+
+- Plug-in APIs to enhance functionality and hook into important processes
+
+# 0.4 <a name="0.4"></a>
+
+Goal: Create a the first plug-in, which will supply the basic building blocks for Java-specific development
 
 ## Plug-ins
 
@@ -35,13 +57,23 @@ Goal: Write a Java Project From Scratch Within the IDE
         - Support for specifying Java version
         - Classpath specification
             - Multiple classpath containers which can be used/excluded for subsets of source files (compile, test, etc) [(Issue #4)](https://github.com/Corona-IDE/corona-ide/issues/4)
+
+
+# 0.5: ALPHA <a name="alpha"></a> <a name="0.5"></a>
+
+Goal: Write a Java Project From Scratch Within the IDE, with basic Java IDE quality-of-life features
+
+## Plug-ins
+
+- Languages
+    - Java
         - Code Completion
         - Package-style project viewing
         - Creation of new classes and other constructs
         - Running applications
             - Debugging
 
-# GA (~1.0) <a name="ga"></a>
+# 1.0: GA <a name="ga"></a> <a name="1.0"></a>
 
 Goal: General Productivity Features Implemented - Corona Switches to Being Developed Within Corona IDE
 
