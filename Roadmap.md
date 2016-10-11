@@ -4,9 +4,7 @@ The current plans for future Corona IDE features. This is a rough outline - noth
 
 # Proposed Features - Unassigned <a name="proposed"></a>
 
-## Integrations
-
-- Gradle Plugin for Corona Plug-in development
+ (All assigned)
 
 # 0.1 <a name="0.1"></a>
 
@@ -89,6 +87,10 @@ Goal: General Productivity Features Implemented - Corona Switches to Being Devel
 - Ability to change/save layouts
 - Navigation
     - Project Group Structure
+
+## Integrations
+
+- Gradle Plugin for Corona Plug-in development
 
 ## Plug-ins
 
