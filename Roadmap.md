@@ -13,10 +13,10 @@ Goal: A compiling, basic viewer which presents the basics of the representations
 ## Features
 
 - UI
-    - Editor
-    - Project (folder/file) navigation
+    - Editor [(Issue #9)] (https://github.com/Corona-IDE/corona-ide/issues/9)
+    - Project (folder/file) navigation [(Issue #10)] (https://github.com/Corona-IDE/corona-ide/issues/10)
 - Navigation
-    - Projects
+    - Projects [(Issue #11)] (https://github.com/Corona-IDE/corona-ide/issues/11)
         - Create New Project With Appropriate Setup
         - View Projects
         - Delete Projects
