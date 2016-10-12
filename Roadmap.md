@@ -12,6 +12,7 @@ Goal: A compiling, basic viewer which presents the basics of the representations
 
 ## Features
 
+- Launcher to Start Application [(Issue #12)] (https://github.com/Corona-IDE/corona-ide/issues/12)
 - UI
     - Editor [(Issue #9)] (https://github.com/Corona-IDE/corona-ide/issues/9)
     - Project (folder/file) navigation [(Issue #10)] (https://github.com/Corona-IDE/corona-ide/issues/10)
@@ -87,6 +88,7 @@ Goal: General Productivity Features Implemented - Corona Switches to Being Devel
 - Ability to change/save layouts
 - Navigation
     - Project Group Structure
+- Code Formatting
 
 ## Integrations
 
